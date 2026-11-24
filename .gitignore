@@ -114,3 +114,5 @@ memory.json.*
 
 
 !buildTools
+
+!.woodpecker
