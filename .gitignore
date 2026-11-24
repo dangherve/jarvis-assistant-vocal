@@ -83,6 +83,7 @@ musique/captures/
 finances/*
 !finances/abonnements.example.yaml
 
+<<<<<<< HEAD
 # Pack de configuration Claude Code temporaire (supprime apres installation)
 _claude-setup/
 
@@ -110,3 +111,6 @@ memory.json.*
 !config.example.yaml
 !desktop_agent/config.example.yaml
 !satellite_pi/config.exemple.yaml
+
+
+!buildTools
